@@ -1,12 +1,12 @@
 <div align="center">
 
-  ![Header](https://vercel.app)
+  <img src="https://vercel.app" width="100%" />
 
-  [![Typing SVG](https://demolab.com)](https://git.io)
+  <br/>
+
+  <img src="https://demolab.com" />
 
 </div>
-
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00E676&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Frontend+Developer;JavaScript+Developer;Aspiring+Software+Engineer" />
