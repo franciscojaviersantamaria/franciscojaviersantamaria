@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Francisco Javier Developer Banner">
+  <img src="2e182663-a52e-45da-9baa-264815fe1ea3.png" width="100%" alt="Francisco Javier Developer Banner">
 </p>
 
 <h1 align="center">Hi, I'm Francisco Javier 👋</h1>
