@@ -1,16 +1,18 @@
-<div align="center">
+<p align="center">
+  <img src="PEGA_AQUI_LA_URL_DEL_BANNER" width="100%" />
+</p>
 
-  <img src="https://readme-typing-svg. + demolab.com?" width="100%" />
-
-  <br/>
-
-  <img src="font=Fira+Code&weight=700&size=28&pause=1000&color=E8A2B8&center=true&vCenter=true&width=500" />
-
-</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00E676&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Frontend+Developer;JavaScript+Developer;Aspiring+Software+Engineer" />
 </p>
+
+<p align="center">
+  <a href="https://franciscojaviersantamaria.github.io/Personal-Portafolio-Mywebsite/">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+</p>
+
 
 ---
 
@@ -56,16 +58,6 @@ Check out my repositories and ongoing development projects:
     <img src="https://img.shields.io/badge/View_All_Repositories-Explore-00A86B?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
----
-
-## 🌐 My Portfolio
-
-<p align="center">
-  <a href="https://franciscojaviersantamaria.github.io/Personal-Portafolio-Mywebsite/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white">
-  </a>
-</p>
-
 ---
 
 ## 📫 Contact Me
