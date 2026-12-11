@@ -3,10 +3,6 @@
   <img src="2e182663-a52e-45da-9baa-264815fe1ea3.png" width="100%" alt="Francisco Javier Developer Banner">
 </p>
 
-<h1 align="center">Hi, I'm Francisco Javier 👋</h1>
-
-<h3 align="center">Software Engineering Student | Aspiring Developer</h3>
-
 <p align="center">
   <a href="https://franciscojaviersantamaria.github.io/Personal-Portafolio-Mywebsite/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white">
