@@ -63,16 +63,6 @@ Check out my repositories and ongoing development projects:
     <img src="https://img.shields.io/badge/View_All_Repositories-Explore-00A86B?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=franciscojaviersantamaria&show_icons=true&theme=merko&hide_border=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=franciscojaviersantamaria&layout=compact&theme=merko&hide_border=true" height="165">
-</p>
-
 ---
 
 ## 🌐 My Portfolio
