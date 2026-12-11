@@ -1,18 +1,10 @@
-<!-- BANNER -->
+
 <p align="center">
-  <img src="Banner neon de Francisco Javier.gif" width="100%" alt="Francisco Javier Developer Banner">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00E676&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Frontend+Developer;JavaScript+Developer;Aspiring+Software+Engineer" />
 </p>
 
 <p align="center">
-  <a href="https://franciscojaviersantamaria.github.io/Personal-Portafolio-Mywebsite/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white">
-  </a>
-  <a href="https://github.com/franciscojaviersantamaria?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-Explore_My_Work-303A36?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="mailto:francisco.santamaria.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-Get_In_Touch-00A86B?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+  <img src="2e182663-a52e-45da-9baa-264815fe1ea3.png" width="100%">
 </p>
 
 ---
