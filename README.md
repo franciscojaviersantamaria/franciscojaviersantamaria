@@ -1,13 +1,3 @@
-<div align="center">
-
-  <!-- Banner superior ondulado con degradado -->
-  <img src="https://vercel.app" width="100%" />
-
-  <!-- Texto animado tipo máquina de escribir -->
-  <img src="https://demolab.com" alt="Typing SVG" />
-
-</div>
-
 
 <h1 align="center">Hi, I'm Francisco Javier 👋</h1>
 
