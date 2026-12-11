@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="2e182663-a52e-45da-9baa-264815fe1ea3.png" width="100%" alt="Francisco Javier Developer Banner">
+  <img src="Banner neon de Francisco Javier.gif" width="100%" alt="Francisco Javier Developer Banner">
 </p>
 
 <p align="center">
