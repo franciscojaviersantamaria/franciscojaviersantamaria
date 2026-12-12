@@ -82,3 +82,5 @@ Check out my repositories and ongoing development projects:
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:064e3b,100:00ff66&height=150&section=footer"/>
