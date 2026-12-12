@@ -1,8 +1,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:064e3b,100:00ff66&height=200&section=header&text=Francisco%20Santamaria&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
-
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00E676&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Frontend+Developer;JavaScript+Developer;Aspiring+Software+Engineer" />
 </p>
